@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+
+
+    @media (max-width: 576px) {
+    .swiper-button-next,
+    .swiper-button-prev {
+      width: 24px;
+      height: 24px;
+      font-size: 12px ;
+    }
+    }
